@@ -1,6 +1,7 @@
 ## Steps to deploy
 
 ```bash
+git checkout main
 git branch -D gh-pages
 git push -d origin gh-pages
 git checkout -b gh-pages
