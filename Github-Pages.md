@@ -2,6 +2,7 @@
 
 ```bash
 git checkout main
+git fetch && git pull
 git branch -D gh-pages
 git push -d origin gh-pages
 git checkout -b gh-pages
