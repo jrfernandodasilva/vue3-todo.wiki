@@ -1,4 +1,8 @@
-| Url or Command | Description |
-|---|---|
-| https://realfavicongenerator.net | Favicon Generator. For real. |
-| `yarn build && npx http-server dist` | Build project and serve the app locally |
+### Sites
+- Favicon Generator. For real. - https://realfavicongenerator.net
+
+### Commands
+- Build project and serve the app locally |
+```bash
+yarn build && npx http-server dist
+```
